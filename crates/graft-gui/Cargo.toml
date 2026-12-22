@@ -34,3 +34,9 @@ eframe = { version = "0.33", default-features = false, features = ["default_font
 winres = "0.1"
 image = "0.25"
 ico = "0.3"
+
+# Renders the patcher's screens to PNG files in tests, without opening a window
+[dev-dependencies]
+egui_kittest = { version = "0.33", features = ["wgpu", "snapshot"] }
+# egui_kittest turns on egui's accesskit feature, and egui-winit only compiles when it has the same
+eframe = { version = "0.33", default-features = false, features = ["accesskit"] }

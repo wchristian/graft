@@ -1335,6 +1335,10 @@ mod tests {
     }
 }
 
+#[cfg(test)]
+#[path = "gui_snapshots.rs"]
+mod snapshots;
+
 /// Run the GUI application
 pub fn run(patch_data: Option<&[u8]>) -> eframe::Result<()> {
     // The window's height follows the content, see `fit_window_to_content`, so players
